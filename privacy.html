@@ -16,8 +16,16 @@
 make Kyvira run no server that receives your data.</p>
 
 <h2>What Kyvira accesses</h2>
-<p>Only what you connect. For Google, that is read-only access to Gmail (<code>gmail.readonly</code>) and Google
-Calendar (<code>calendar.readonly</code>). Kyvira cannot send mail, delete messages or change events.</p>
+<p>Only what you connect. For Google, that is read-only access to:</p>
+<ul>
+<li>Gmail (<code>gmail.readonly</code>) and Google Calendar (<code>calendar.readonly</code>)</li>
+<li>Google Drive, Docs, Sheets and Slides (<code>drive.readonly</code>, <code>documents.readonly</code>,
+<code>spreadsheets.readonly</code>, <code>presentations.readonly</code>)</li>
+<li>Google Forms and their responses (<code>forms.body.readonly</code>, <code>forms.responses.readonly</code>)</li>
+<li>Google Contacts (<code>contacts.readonly</code>) and Google Tasks (<code>tasks.readonly</code>)</li>
+<li>YouTube (<code>youtube.readonly</code>) and Google Meet meeting records (<code>meetings.space.readonly</code>)</li>
+</ul>
+<p>Kyvira cannot send mail, change or delete files, events, contacts or tasks, or post anything.</p>
 
 <h2>Where your data goes</h2>
 <ul>
